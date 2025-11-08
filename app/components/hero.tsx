@@ -41,7 +41,7 @@ export function Hero() {
         See the top <span className="text-chart-1">{displayedText}</span>
         <span className="inline-block animate-[blink_1s_step-end_infinite]">|</span>
         <br />
-        ranked
+        ranked by ELO
       </h1>
       <style jsx>{`
         @keyframes blink {
